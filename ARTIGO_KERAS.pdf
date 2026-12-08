@@ -1,0 +1,375 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 745 >>
+stream
+BT /F2 12 Tf 0.000 Tw 1 0 0 1 137.34 756.89 Tm (CENTRO UNIVERSIT\301RIO EUR\315PIDES DE MAR\315LIA \226 UNIVEM) Tj ET
+BT /F2 12 Tf 0.000 Tw 1 0 0 1 173.82 739.89 Tm (BACHARELADO EM SISTEMAS DE INFORMA\307\303O) Tj ET
+BT /F1 12 Tf 0.000 Tw 1 0 0 1 205.02 618.89 Tm (Isac Rabelo Teotonio Lopes \226 RA 617865) Tj ET
+BT /F1 12 Tf 0.000 Tw 1 0 0 1 207.90 599.89 Tm (Vinicius de Oliveira Corr\352a \226 RA 638910) Tj ET
+BT /F2 12 Tf 0.000 Tw 1 0 0 1 147.12 468.89 Tm (REDES NEURAIS COM KERAS APLICADAS A PROBLEMAS) Tj ET
+BT /F2 12 Tf 0.000 Tw 1 0 0 1 165.54 450.89 Tm (DE REGRESS\303O E CLASSIFICA\307\303O MULTICLASSE) Tj ET
+BT /F1 12 Tf 0.000 Tw 1 0 0 1 293.82 78.00 Tm (Mar\355lia) Tj ET
+BT /F1 12 Tf 0.000 Tw 1 0 0 1 299.76 60.00 Tm (2026) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4973 >>
+stream
+BT /F1 10 Tf 1 0 0 1 531.00 789.00 Tm (1) Tj ET
+BT /F2 12 Tf 1 0 0 1 108.15 757.00 Tm (Redes neurais com Keras aplicadas a problemas de regress\343o e classifica\347\343o) Tj ET
+BT /F2 12 Tf 1 0 0 1 281.52 743.00 Tm (multiclasse) Tj ET
+BT /F3 12 Tf 1 0 0 1 122.64 724.00 Tm (Neural networks with Keras for regression and multiclass classification) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 691.00 Tm (RESUMO) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 673.00 Tm (Este artigo compara redes neurais densas implementadas com Keras a modelos de) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 659.00 Tm (refer\352ncia em duas tarefas de aprendizado supervisionado. Na regress\343o, estima-se) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 645.00 Tm (um indicador de progress\343o da doen\347a na base Diabetes. Na classifica\347\343o,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 631.00 Tm (identificam-se tr\352s classes de vinho na base Wine. Os dados s\343o divididos em treino,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 617.00 Tm (valida\347\343o e teste, com padroniza\347\343o ajustada no treino e parada antecipada com) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 603.00 Tm (base na valida\347\343o. Na regress\343o, a rede obteve R\262 de 0,503, ante 0,446 da regress\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 589.00 Tm (linear. Na classifica\347\343o, a rede alcan\347ou 94,44% de acur\341cia, ante 97,22% da) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 575.00 Tm (regress\343o log\355stica. A diferen\347a de classifica\347\343o corresponde a uma amostra no) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 561.00 Tm (teste. O desempenho relativo variou entre as tarefas e foi estimado em uma \372nica) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 547.00 Tm (divis\343o de cada base.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 528.00 Tm (Palavras-chave: redes neurais; Keras; regress\343o; classifica\347\343o multiclasse;) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 514.00 Tm (aprendizado supervisionado.) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 490.00 Tm (ABSTRACT) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 472.00 Tm (This article compares dense neural networks implemented with Keras against) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 458.00 Tm (baseline models in two supervised learning tasks. The regression model estimates a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 444.00 Tm (disease progression score on the Diabetes dataset. The classification model) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 430.00 Tm (identifies three wine classes on the Wine dataset. Each dataset is split into training,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 416.00 Tm (validation and test sets. Standardization is fitted on the training set, and early) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 402.00 Tm (stopping is based on validation loss. In regression, the neural network achieved an) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 388.00 Tm (R\262 of 0.503, compared with 0.446 for linear regression. In classification, the neural) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 374.00 Tm (network achieved 94.44% accuracy, compared with 97.22% for logistic regression.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 360.00 Tm (The accuracy gap corresponds to one test sample. Relative performance varied by) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 346.00 Tm (task and was estimated using a single split of each dataset.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 327.00 Tm (Keywords: neural networks; Keras; regression; multiclass classification; supervised) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 313.00 Tm (learning.) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 289.00 Tm (1 Introdu\347\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 271.00 Tm (Redes neurais artificiais est\343o entre as t\351cnicas mais difundidas do) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 257.00 Tm (aprendizado de m\341quina e sustentam avan\347os em vis\343o computacional, linguagem) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 243.00 Tm (natural e an\341lise de dados em geral \050Goodfellow; Bengio; Courville, 2016\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 229.00 Tm (Bibliotecas como o Keras, integrado ao TensorFlow, reduzem a barreira de entrada) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 215.00 Tm (para construir, treinar e avaliar esses modelos \050Abadi et al., 2016\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 196.00 Tm (Dois problemas supervisionados aparecem com frequ\352ncia na pr\341tica: a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 182.00 Tm (regress\343o, em que o alvo \351 um valor num\351rico cont\355nuo, e a classifica\347\343o, em que o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 168.00 Tm (alvo \351 uma categoria. Em dados tabulares pequenos, modelos cl\341ssicos simples) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 154.00 Tm (costumam ser competitivos, e por isso \351 importante comparar a rede neural a um) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 140.00 Tm (modelo de refer\352ncia antes de concluir que a complexidade adicional compensa.) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 121.00 Tm (O objetivo deste trabalho \351 implementar e analisar dois experimentos com) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 107.00 Tm (redes neurais densas em Keras: \050i\051 regress\343o da progress\343o de diabetes e \050ii\051) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 5395 >>
+stream
+BT /F1 10 Tf 1 0 0 1 531.00 789.00 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 757.00 Tm (classifica\347\343o de vinhos em tr\352s cultivares. Para cada um, descrevem-se a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 743.00 Tm (metodologia, as m\351tricas e a compara\347\343o com um modelo cl\341ssico. O texto est\341) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 729.00 Tm (organizado assim: a Se\347\343o 2 apresenta a fundamenta\347\343o te\363rica; a Se\347\343o 3, a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 715.00 Tm (metodologia; a Se\347\343o 4, os resultados e a discuss\343o; e a Se\347\343o 5, a conclus\343o.) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 691.00 Tm (2 Fundamenta\347\343o te\363rica) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 668.00 Tm (2.1 Redes neurais densas) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 650.00 Tm (Uma rede neural densa \050feedforward\051 \351 composta por camadas de neur\364nios.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 636.00 Tm (Cada neur\364nio calcula uma soma ponderada de suas entradas, soma um vi\351s e aplica) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 622.00 Tm (uma fun\347\343o de ativa\347\343o n\343o linear. Empilhar camadas permite representar rela\347\365es) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 608.00 Tm (complexas entre entradas e sa\355da. Redes com ao menos uma camada oculta e) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 594.00 Tm (ativa\347\343o n\343o linear s\343o aproximadoras universais de fun\347\365es cont\355nuas, sob) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 580.00 Tm (condi\347\365es adequadas \050Hornik; Stinchcombe; White, 1989\051. Esse resultado garante a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 566.00 Tm (capacidade de representa\347\343o, mas n\343o diz nada sobre a facilidade de treinar a rede) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 552.00 Tm (nem sobre sua capacidade de generalizar.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 528.00 Tm (2.2 Fun\347\365es de ativa\347\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 510.00 Tm (A fun\347\343o ReLU, definida por f\050x\051 = max\0500, x\051, \351 a ativa\347\343o mais usada nas) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 496.00 Tm (camadas ocultas por ser simples e favorecer o treinamento \050Nair; Hinton, 2010\051. Na) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 482.00 Tm (sa\355da de problemas de classifica\347\343o multiclasse emprega-se a fun\347\343o softmax, que) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 468.00 Tm (transforma as sa\355das da rede em probabilidades n\343o negativas que somam 1. Na) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 454.00 Tm (regress\343o, a sa\355da \351 linear, sem ativa\347\343o, para que a rede possa produzir qualquer) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 440.00 Tm (valor real.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 416.00 Tm (2.3 Fun\347\365es de perda) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 398.00 Tm (A perda mede a dist\342ncia entre a predi\347\343o e o valor real e \351 a quantidade) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 384.00 Tm (minimizada no treino. Na regress\343o usa-se o erro quadr\341tico m\351dio \050MSE\051, em que) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 370.00 Tm (yi \351 o valor real, pi o valor previsto e n o n\372mero de amostras: O MSE \351 a soma dos) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 356.00 Tm (quadrados dos erros dividida por n. Na classifica\347\343o multiclasse usa-se a entropia) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 342.00 Tm (cruzada categ\363rica, que penaliza probabilidades baixas atribu\355das \340 classe correta.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 328.00 Tm (Com r\363tulos inteiros, como neste trabalho, utiliza-se sua vers\343o esparsa \050sparse) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 314.00 Tm (categorical crossentropy\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 290.00 Tm (2.4 Treinamento) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 272.00 Tm (Os pesos s\343o ajustados por descida de gradiente, com os gradientes) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 258.00 Tm (calculados pelo algoritmo de retropropaga\347\343o \050Rumelhart; Hinton; Williams, 1986\051. O) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 244.00 Tm (otimizador Adam adapta a taxa de aprendizado de cada par\342metro a partir de) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 230.00 Tm (estimativas dos momentos do gradiente \050Kingma; Ba, 2015\051. O treino \351 feito em) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 216.00 Tm (lotes \050mini-batches\051 de amostras, e uma passagem completa pelos dados de treino) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 202.00 Tm (\351 chamada de \351poca.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 178.00 Tm (2.5 Generaliza\347\343o, parada antecipada e normaliza\347\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 160.00 Tm (Uma rede pode ajustar-se demais aos dados de treino \050sobreajuste\051,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 146.00 Tm (perdendo desempenho em dados novos. Reserva-se um conjunto de valida\347\343o para) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 132.00 Tm (monitorar a generaliza\347\343o durante o treino, e a parada antecipada interrompe o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 118.00 Tm (treinamento quando a perda de valida\347\343o deixa de melhorar por um n\372mero de \351pocas) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 104.00 Tm (\050paci\352ncia\051, restaurando os melhores pesos \050Keras, [s. d.]; Goodfellow; Bengio;) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 90.00 Tm (Courville, 2016\051. A normaliza\347\343o das vari\341veis de entrada \050padroniza\347\343o com m\351dia) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 76.00 Tm (zero e desvio padr\343o um\051 costuma acelerar e estabilizar o treino. Os par\342metros da) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 5584 >>
+stream
+BT /F1 10 Tf 1 0 0 1 531.00 789.00 Tm (3) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 757.00 Tm (normaliza\347\343o devem ser estimados apenas no conjunto de treino, para que nenhuma) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 743.00 Tm (informa\347\343o dos dados de valida\347\343o e teste vaze para o modelo.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 719.00 Tm (2.6 M\351tricas de avalia\347\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 701.00 Tm (Na regress\343o, empregam-se o erro absoluto m\351dio \050MAE\051, a raiz do erro) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 687.00 Tm (quadr\341tico m\351dio \050RMSE\051 e o coeficiente de determina\347\343o \050R\262\051, que compara o erro) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 673.00 Tm (quadr\341tico do modelo ao de uma previs\343o constante pela m\351dia do teste. Na) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 659.00 Tm (classifica\347\343o, empregam-se a acur\341cia, a medida F1 macro \050m\351dia simples do F1) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 645.00 Tm (de cada classe, que d\341 o mesmo peso a todas as classes\051 e a matriz de confus\343o,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 631.00 Tm (que mostra quais classes s\343o confundidas entre si \050Pedregosa et al., 2011\051.) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 607.00 Tm (3 Metodologia) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 584.00 Tm (3.1 Conjuntos de dados) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 566.00 Tm (O conjunto Diabetes re\372ne 442 pacientes, com 10 vari\341veis cl\355nicas de entrada) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 552.00 Tm (e, como alvo, uma medida quantitativa da progress\343o da doen\347a um ano ap\363s a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 538.00 Tm (coleta \050Scikit-learn, [s. d.]\051. O) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 519.00 Tm (conjunto Wine cont\351m 178 amostras de vinhos de tr\352s cultivares da mesma) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 505.00 Tm (regi\343o da It\341lia, descritas por 13 vari\341veis de an\341lise qu\355mica \050Aeberhard; Forina,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 491.00 Tm (1991\051. Ambos foram obtidos pelo scikit-learn \050Pedregosa et al., 2011\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 467.00 Tm (3.2 Divis\343o e pr\351-processamento) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 449.00 Tm (Cada conjunto foi dividido em 60% para treino, 20% para valida\347\343o e 20% para) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 435.00 Tm (teste, com semente fixa \05042\051. Na classifica\347\343o a divis\343o foi estratificada por classe.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 421.00 Tm (Resultaram 264, 89 e 89 amostras no Diabetes e 106, 36 e 36 no Wine. As vari\341veis) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 407.00 Tm (foram padronizadas com StandardScaler ajustado somente no treino. Na regress\343o,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 393.00 Tm (o alvo tamb\351m foi padronizado no treino e revertido \340 escala original para o c\341lculo) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 379.00 Tm (das m\351tricas. O conjunto de teste foi usado apenas na avalia\347\343o final.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 355.00 Tm (3.3 Arquiteturas e treinamento) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 337.00 Tm (As redes s\343o sequenciais, com duas camadas ocultas ReLU. A Tabela 1) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 323.00 Tm (resume as configura\347\365es. Em ambos os casos usou-se o otimizador Adam, com taxa) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 309.00 Tm (de aprendizado de 0,001 e lotes de 16 amostras. A parada antecipada monitorou a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 295.00 Tm (perda de valida\347\343o, com paci\352ncia de 30 \351pocas e restaura\347\343o dos melhores pesos.) Tj ET
+BT /F1 10 Tf 1 0 0 1 85.00 276.00 Tm (Tabela 1 \226 Configura\347\343o das redes neurais) Tj ET
+85 268 m 539 268 l S
+BT /F2 10 Tf 1 0 0 1 88.00 256.00 Tm (Par\342metro) Tj ET
+BT /F2 10 Tf 1 0 0 1 233.00 256.00 Tm (Regress\343o \050Diabetes\051) Tj ET
+BT /F2 10 Tf 1 0 0 1 373.00 256.00 Tm (Classifica\347\343o \050Wine\051) Tj ET
+85 250 m 539 250 l S
+BT /F1 10 Tf 1 0 0 1 88.00 238.00 Tm (Camadas ocultas) Tj ET
+BT /F1 10 Tf 1 0 0 1 233.00 238.00 Tm (64 e 32 neur\364nios, ReLU) Tj ET
+BT /F1 10 Tf 1 0 0 1 373.00 238.00 Tm (32 e 16 neur\364nios, ReLU) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 220.00 Tm (Sa\355da) Tj ET
+BT /F1 10 Tf 1 0 0 1 233.00 220.00 Tm (1 neur\364nio, linear) Tj ET
+BT /F1 10 Tf 1 0 0 1 373.00 220.00 Tm (3 neur\364nios, softmax) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 202.00 Tm (Fun\347\343o de perda) Tj ET
+BT /F1 10 Tf 1 0 0 1 233.00 202.00 Tm (Erro quadr\341tico m\351dio) Tj ET
+BT /F1 10 Tf 1 0 0 1 373.00 202.00 Tm (Entropia cruzada categ\363rica esparsa) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 184.00 Tm (Limite de \351pocas / executadas) Tj ET
+BT /F1 10 Tf 1 0 0 1 233.00 184.00 Tm (500 / 39) Tj ET
+BT /F1 10 Tf 1 0 0 1 373.00 184.00 Tm (300 / 192) Tj ET
+85 178 m 539 178 l S
+BT /F1 10 Tf 1 0 0 1 85.00 165.00 Tm (Fonte: elaborada pelos autores com dados do experimento \0502026\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 145.00 Tm (3.4 Modelos de refer\352ncia e ambiente) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 127.00 Tm (Como refer\352ncia, usaram-se a regress\343o linear \050regress\343o\051 e a regress\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 113.00 Tm (log\355stica \050classifica\347\343o\051, treinadas sobre os mesmos dados normalizados e) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 99.00 Tm (avaliadas no mesmo conjunto de teste. A implementa\347\343o foi feita em Python, com) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 85.00 Tm (TensorFlow/Keras 2.21.0 para as redes, scikit-learn para os modelos de refer\352ncia,) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 71.00 Tm (a divis\343o dos dados e as m\351tricas, e Matplotlib para os gr\341ficos. A semente 42 foi) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 5721 >>
+stream
+BT /F1 10 Tf 1 0 0 1 531.00 789.00 Tm (4) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 757.00 Tm (fixada para Python, NumPy e TensorFlow, com opera\347\365es determin\355sticas ativadas) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 743.00 Tm (quando dispon\355veis. O c\363digo, as curvas de perda e os demais gr\341ficos est\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 729.00 Tm (dispon\355veis no notebook do projeto no Google Colab.) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 705.00 Tm (4 Resultados e discuss\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 682.00 Tm (4.1 Regress\343o \050Diabetes\051) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 664.00 Tm (A Tabela 2 apresenta os resultados das 89 amostras de teste. A rede neural) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 650.00 Tm (reduziu o MAE em 5,6% e o RMSE em 5,2% em rela\347\343o \340 regress\343o linear. O R\262) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 636.00 Tm (passou de 0,446 para 0,503.) Tj ET
+BT /F1 10 Tf 1 0 0 1 85.00 617.00 Tm (Tabela 2 \226 Desempenho da regress\343o em 89 registros de teste) Tj ET
+85 609 m 539 609 l S
+BT /F2 10 Tf 1 0 0 1 88.00 597.00 Tm (Modelo) Tj ET
+BT /F2 10 Tf 1 0 0 1 268.00 597.00 Tm (MAE) Tj ET
+BT /F2 10 Tf 1 0 0 1 353.00 597.00 Tm (RMSE) Tj ET
+BT /F2 10 Tf 1 0 0 1 445.00 597.00 Tm (R\262) Tj ET
+85 591 m 539 591 l S
+BT /F1 10 Tf 1 0 0 1 88.00 579.00 Tm (Rede neural) Tj ET
+BT /F1 10 Tf 1 0 0 1 268.00 579.00 Tm (40,52) Tj ET
+BT /F1 10 Tf 1 0 0 1 353.00 579.00 Tm (51,34) Tj ET
+BT /F1 10 Tf 1 0 0 1 445.00 579.00 Tm (0,503) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 561.00 Tm (Regress\343o linear) Tj ET
+BT /F1 10 Tf 1 0 0 1 268.00 561.00 Tm (42,92) Tj ET
+BT /F1 10 Tf 1 0 0 1 353.00 561.00 Tm (54,16) Tj ET
+BT /F1 10 Tf 1 0 0 1 445.00 561.00 Tm (0,446) Tj ET
+85 555 m 539 555 l S
+BT /F1 10 Tf 1 0 0 1 85.00 542.00 Tm (Fonte: elaborada pelos autores com dados do experimento \0502026\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 527.00 Tm (O gr\341fico de valores reais e previstos, dispon\355vel no notebook, mostra) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 513.00 Tm (dispers\343o em torno da diagonal e tend\352ncia de subestima\347\343o dos valores mais altos.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 499.00 Tm (A perda de valida\347\343o deixou de melhorar enquanto a perda de treino continuou) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 485.00 Tm (caindo, sinal compat\355vel com sobreajuste. A parada antecipada encerrou o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 471.00 Tm (treinamento na \351poca 39 e restaurou os pesos com a menor perda de valida\347\343o.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 447.00 Tm (4.2 Classifica\347\343o \050Wine\051) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 429.00 Tm (A rede neural classificou corretamente 34 das 36 amostras de teste, e a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 415.00 Tm (regress\343o log\355stica acertou 35. A diferen\347a de acur\341cia foi de 2,78 pontos) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 401.00 Tm (percentuais. As Tabelas 3 e 4 apresentam os resultados.) Tj ET
+BT /F1 10 Tf 1 0 0 1 85.00 382.00 Tm (Tabela 3 \226 Desempenho da classifica\347\343o em 36 amostras de teste) Tj ET
+85 374 m 539 374 l S
+BT /F2 10 Tf 1 0 0 1 88.00 362.00 Tm (Modelo) Tj ET
+BT /F2 10 Tf 1 0 0 1 233.00 362.00 Tm (Acur\341cia) Tj ET
+BT /F2 10 Tf 1 0 0 1 373.00 362.00 Tm (F1 macro) Tj ET
+85 356 m 539 356 l S
+BT /F1 10 Tf 1 0 0 1 88.00 344.00 Tm (Rede neural) Tj ET
+BT /F1 10 Tf 1 0 0 1 233.00 344.00 Tm (94,44%) Tj ET
+BT /F1 10 Tf 1 0 0 1 373.00 344.00 Tm (94,07%) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 326.00 Tm (Regress\343o log\355stica) Tj ET
+BT /F1 10 Tf 1 0 0 1 233.00 326.00 Tm (97,22%) Tj ET
+BT /F1 10 Tf 1 0 0 1 373.00 326.00 Tm (97,10%) Tj ET
+85 320 m 539 320 l S
+BT /F1 10 Tf 1 0 0 1 85.00 307.00 Tm (Fonte: elaborada pelos autores com dados do experimento \0502026\051.) Tj ET
+BT /F1 10 Tf 1 0 0 1 85.00 292.00 Tm (Tabela 4 \226 Matriz de confus\343o da rede neural no conjunto Wine) Tj ET
+85 284 m 539 284 l S
+BT /F2 10 Tf 1 0 0 1 88.00 272.00 Tm (Real / prevista) Tj ET
+BT /F2 10 Tf 1 0 0 1 268.00 272.00 Tm (Classe 0) Tj ET
+BT /F2 10 Tf 1 0 0 1 353.00 272.00 Tm (Classe 1) Tj ET
+BT /F2 10 Tf 1 0 0 1 445.00 272.00 Tm (Classe 2) Tj ET
+85 266 m 539 266 l S
+BT /F1 10 Tf 1 0 0 1 88.00 254.00 Tm (Classe 0) Tj ET
+BT /F1 10 Tf 1 0 0 1 268.00 254.00 Tm (12) Tj ET
+BT /F1 10 Tf 1 0 0 1 353.00 254.00 Tm (0) Tj ET
+BT /F1 10 Tf 1 0 0 1 445.00 254.00 Tm (0) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 236.00 Tm (Classe 1) Tj ET
+BT /F1 10 Tf 1 0 0 1 268.00 236.00 Tm (0) Tj ET
+BT /F1 10 Tf 1 0 0 1 353.00 236.00 Tm (14) Tj ET
+BT /F1 10 Tf 1 0 0 1 445.00 236.00 Tm (0) Tj ET
+BT /F1 10 Tf 1 0 0 1 88.00 218.00 Tm (Classe 2) Tj ET
+BT /F1 10 Tf 1 0 0 1 268.00 218.00 Tm (0) Tj ET
+BT /F1 10 Tf 1 0 0 1 353.00 218.00 Tm (2) Tj ET
+BT /F1 10 Tf 1 0 0 1 445.00 218.00 Tm (8) Tj ET
+85 212 m 539 212 l S
+BT /F1 10 Tf 1 0 0 1 85.00 199.00 Tm (Fonte: elaborada pelos autores com dados do experimento \0502026\051.) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 184.00 Tm (A rede classificou corretamente todas as amostras das classes 0 e 1. Os dois) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 170.00 Tm (erros ocorreram na classe 2, com previs\343o de classe 1. No gr\341fico dispon\355vel no) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 156.00 Tm (notebook, a perda de treino se aproximou de zero e a de valida\347\343o se estabilizou sem) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 142.00 Tm (aumento percept\355vel.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 118.00 Tm (4.3 Discuss\343o geral) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 100.00 Tm (Nos dois experimentos, a rede neural teve desempenho compar\341vel ao do) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 86.00 Tm (modelo de refer\352ncia: ligeiramente melhor na regress\343o e ligeiramente pior na) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 72.00 Tm (classifica\347\343o. O desempenho depende da base, da configura\347\343o do modelo e da) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 6041 >>
+stream
+BT /F1 10 Tf 1 0 0 1 531.00 789.00 Tm (5) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 757.00 Tm (divis\343o utilizadas. As limita\347\365es do estudo s\343o: \050i\051 uma \372nica divis\343o dos dados e) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 743.00 Tm (uma \372nica semente, sem estimativa de variabilidade; \050ii\051 aus\352ncia de busca) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 729.00 Tm (sistem\341tica de hiperpar\342metros; e \050iii\051 conjuntos de teste pequenos. Como trabalhos) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 715.00 Tm (futuros, sugerem-se a valida\347\343o cruzada com repeti\347\365es, o uso de regulariza\347\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 701.00 Tm (\050como Dropout e L2\051, a varia\347\343o das arquiteturas e o teste em bases maiores.) Tj ET
+BT /F2 12 Tf 1 0 0 1 85.00 677.00 Tm (5 Conclus\343o) Tj ET
+BT /F1 12 Tf 1 0 0 1 120.00 659.00 Tm (Este trabalho implementou redes neurais densas em Keras para regress\343o e) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 645.00 Tm (classifica\347\343o multiclasse e as comparou a modelos cl\341ssicos. Na regress\343o, a rede) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 631.00 Tm (obteve R\262 de 0,503 contra 0,446 da regress\343o linear. Na classifica\347\343o, obteve 94,4%) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 617.00 Tm (de acur\341cia contra 97,2% da regress\343o log\355stica, diferen\347a de uma amostra de teste.) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 603.00 Tm (Nesta divis\343o dos dados, o modelo com melhor desempenho variou conforme a) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 589.00 Tm (tarefa. O estudo tamb\351m mostrou a import\342ncia de pr\341ticas como a separa\347\343o entre) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 575.00 Tm (treino, valida\347\343o e teste, a normaliza\347\343o sem vazamento de dados e a parada) Tj ET
+BT /F1 12 Tf 1 0 0 1 85.00 561.00 Tm (antecipada para conter o sobreajuste.) Tj ET
+BT /F2 12 Tf 1 0 0 1 268.98 537.00 Tm (REFER\312NCIAS) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 519.00 Tm (ABADI, M. et al. TensorFlow: a system for large-scale machine learning. In: USENIX) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 508.80 Tm (Symposium on Operating Systems Design and Implementation, 12., 2016, Savannah. Proceedings) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 498.60 Tm ([...]. Berkeley: USENIX Association, 2016. p. 265-283.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 488.40 Tm (Dispon\355vel em: https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 478.20 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 462.90 Tm (AEBERHARD, S.; FORINA, M. Wine. UCI Machine Learning Repository, 1991. Conjunto de dados.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 452.70 Tm (DOI: 10.24432/C5PC7J.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 442.50 Tm (Dispon\355vel em: https://archive.ics.uci.edu/dataset/109/wine) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 432.30 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 417.00 Tm (GOODFELLOW, I.; BENGIO, Y.; COURVILLE, A. Deep learning. Cambridge: MIT Press, 2016.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 406.80 Tm (Dispon\355vel em: https://www.deeplearningbook.org/) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 396.60 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 381.30 Tm (HORNIK, K.; STINCHCOMBE, M.; WHITE, H. Multilayer feedforward networks are universal) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 371.10 Tm (approximators. Neural Networks, v. 2, n. 5, p. 359-366, 1989.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 360.90 Tm (Dispon\355vel em:) Tj ET
+BT /F1 8 Tf 1 0 0 1 85.00 350.70 Tm (https://www.cs.cmu.edu/~bhiksha/courses/deeplearning/Spring.2020/CMU-IDeeL.github.io/document/readings/Hornik_Stinchcombe_White.pdf) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 340.50 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 325.20 Tm (KERAS. EarlyStopping. Keras API documentation, [s. d.].) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 315.00 Tm (Dispon\355vel em: https://keras.io/api/callbacks/early_stopping/) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 304.80 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 289.50 Tm (KINGMA, D. P.; BA, J. Adam: a method for stochastic optimization. In: International) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 279.30 Tm (Conference on Learning Representations, 3., 2015, San Diego. Proceedings [...], 2015.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 269.10 Tm (Dispon\355vel em: https://arxiv.org/abs/1412.6980) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 258.90 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 243.60 Tm (NAIR, V.; HINTON, G. E. Rectified linear units improve restricted Boltzmann machines. In:) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 233.40 Tm (International Conference on Machine Learning, 27., 2010, Haifa. Proceedings [...]. Madison:) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 223.20 Tm (Omnipress, 2010. p. 807-814.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 213.00 Tm (Dispon\355vel em: https://www.cs.toronto.edu/~hinton/absps/reluICML.pdf) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 202.80 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 187.50 Tm (PEDREGOSA, F. et al. Scikit-learn: machine learning in Python. Journal of Machine Learning) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 177.30 Tm (Research, v. 12, p. 2825-2830, 2011.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 167.10 Tm (Dispon\355vel em: https://www.jmlr.org/papers/v12/pedregosa11a.html) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 156.90 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 141.60 Tm (RUMELHART, D. E.; HINTON, G. E.; WILLIAMS, R. J. Learning representations by) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 131.40 Tm (back-propagating errors. Nature, v. 323, p. 533-536, 1986.) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 121.20 Tm (Dispon\355vel em: https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 111.00 Tm (Acesso em: 8 dez. 2026.) Tj ET
+BT /F1 11 Tf 1 0 0 1 85.00 95.70 Tm (SCIKIT-LEARN. load_diabetes. Scikit-learn documentation, [s. d.].) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 85.50 Tm (Dispon\355vel em: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html) Tj ET
+BT /F1 9 Tf 1 0 0 1 85.00 75.30 Tm (Acesso em: 8 dez. 2026.) Tj ET
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000149 00000 n 
+0000000248 00000 n 
+0000000346 00000 n 
+0000000446 00000 n 
+0000000598 00000 n 
+0000001393 00000 n 
+0000001545 00000 n 
+0000006569 00000 n 
+0000006723 00000 n 
+0000012170 00000 n 
+0000012324 00000 n 
+0000017960 00000 n 
+0000018114 00000 n 
+0000023887 00000 n 
+0000024041 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+30134
+%%EOF
